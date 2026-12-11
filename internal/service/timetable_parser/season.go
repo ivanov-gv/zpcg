@@ -5,8 +5,9 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"net/http"
+	"net/url"
 	"strconv"
-	"strings"
 	"time"
 
 	"github.com/hashicorp/go-retryablehttp"
@@ -60,20 +61,27 @@ const (
 	StationsApiUrl = BaseUrl + "/stops"
 )
 
+// buildUrl builds a routes api url. Query params must be escaped: the api responds with 400 to non-ASCII
+// station names like "Nikšić" passed as is
 func buildUrl(start, end string, date time.Time) string {
-	start = strings.ReplaceAll(start, " ", "+")
-	end = strings.ReplaceAll(end, " ", "+")
-	dateString := date.Format("2006-01-02")
-	return fmt.Sprintf(BaseUrl+"/routes?start=%s&finish=%s&date=%s", start, end, dateString)
+	query := url.Values{}
+	query.Set("start", start)
+	query.Set("finish", end)
+	query.Set("date", date.Format("2006-01-02"))
+	return BaseUrl + "/routes?" + query.Encode()
 }
 
 func (p *seasonParser) parseSeason(season timetable_parser_config.Season) (timetable.Season, error) {
 	var routesResponseBodies []io.ReadCloser
 	for _, route := range p.timetableConfig.Routes {
-		url := buildUrl(route.Start, route.Finish, season.FetchDate)
-		routesResponse, err := retryablehttp.Get(url)
+		routesUrl := buildUrl(route.Start, route.Finish, season.FetchDate)
+		routesResponse, err := retryablehttp.Get(routesUrl)
 		if err != nil {
-			return timetable.Season{}, fmt.Errorf("retryablehttp.Get [url='%s']: %w", url, err)
+			return timetable.Season{}, fmt.Errorf("retryablehttp.Get [url='%s']: %w", routesUrl, err)
+		}
+		if routesResponse.StatusCode != http.StatusOK {
+			_ = routesResponse.Body.Close()
+			return timetable.Season{}, fmt.Errorf("unexpected status code [url='%s']: %d", routesUrl, routesResponse.StatusCode)
 		}
 		routesResponseBodies = append(routesResponseBodies, routesResponse.Body)
 	}

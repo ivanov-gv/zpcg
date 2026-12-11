@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"net/http"
 
 	"github.com/hashicorp/go-retryablehttp"
 	"github.com/rs/zerolog/log"
@@ -52,14 +53,16 @@ func (s *stationParser) parseStations() error {
 	if err != nil {
 		return fmt.Errorf("retryablehttp.Get[url='%s']: %w", StationsApiUrl, err)
 	}
-	rawStationsReader := stationsResponse.Body
 	defer func() {
-		err := rawStationsReader.Close()
+		err := stationsResponse.Body.Close()
 		if err != nil {
 			log.Warn().Err(err).Msg("failed to close raw zpcgStopIdToStationsMap reader")
 		}
 	}()
-	rawStationsBytes, err := io.ReadAll(rawStationsReader)
+	if stationsResponse.StatusCode != http.StatusOK {
+		return fmt.Errorf("unexpected status code [url='%s']: %d", StationsApiUrl, stationsResponse.StatusCode)
+	}
+	rawStationsBytes, err := io.ReadAll(stationsResponse.Body)
 	if err != nil {
 		return fmt.Errorf("io.ReadAll: %w", err)
 	}

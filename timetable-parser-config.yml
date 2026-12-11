@@ -9,210 +9,288 @@
 version:
 timetable:
   seasons:
-    - name: winter-early
+    - name: winter-2026
       start:
-      end: 2026-06-11
-      fetch_date: 2026-06-09
+      end: 2026-12-12
+      fetch_date: 2026-12-11
       update_button_alert_text:
         be: |
           Расклад ужо абноўлены
-          З 13.06.2026 па 14.09.2026 дадасца цягнік Суботыца - Бар
+          З 13.12.2026 новы расклад на 2027 год
+
+          Начныя цягнікі Бар - Белград прыбываюць на ~30 хв пазней
+        de: |
+          Der Fahrplan wurde bereits aktualisiert
+          Ab 13.12.2026 gilt der Fahrplan 2027
+
+          Die Nachtzüge Bar - Belgrad kommen ca. 30 Min. später an, andere Züge ändern sich um max. 2 Min.
+        en: |
+          The timetable has already been updated
+          The 2027 timetable starts on 13.12.2026
+
+          Bar - Belgrade night trains arrive ~30 min later, other trains change by 2 min at most
+        hr: |
+          Vozni red je već ažuriran
+          Od 13.12.2026 vrijedi vozni red za 2027.
+
+          Noćni vlakovi Bar - Beograd stižu ~30 min kasnije, ostali se mijenjaju najviše 2 min
+        ru: |
+          Расписание уже обновлено
+          С 13.12.2026 — расписание на 2027 год
+
+          Ночные поезда Бар - Белград прибудут на ~30 мин позже
+        sk: |
+          Cestovný poriadok bol už aktualizovaný
+          Od 13.12.2026 platí poriadok na rok 2027
+
+          Nočné vlaky Bar - Belehrad prídu o ~30 min neskôr, ostatné sa zmenia najviac o 2 min
+        sr: |
+          Vozni red je već ažuriran
+          Od 13.12.2026 važi vozni red za 2027.
+
+          Noćni vozovi Bar - Beograd stižu ~30 min kasnije, ostali se menjaju najviše 2 min
+        tr: |
+          Tarife zaten güncellendi
+          13.12.2026'dan itibaren 2027 tarifesi geçerli
+
+          Bar - Belgrad gece trenleri ~30 dk geç varacak, diğerleri en fazla 2 dk değişecek
+        uk: |
+          Розклад вже оновлено
+          З 13.12.2026 діє розклад на 2027 рік
+
+          Нічні поїзди Бар - Белград прибувають на ~30 хв пізніше
+      no_trains_warning:
+        be: |
+          На гэтым маршруце цягнікі ходзяць толькі ў летні сезон.
+          З 11.06.2027 па 13.09.2027 у расклад дадасца цягнік Суботыца - Белград - Бар
+        de: |
+          Auf dieser Strecke fahren Züge nur in der Sommersaison.
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Belgrad - Bar in den Fahrplan aufgenommen
+        en: |
+          Trains on this route run only in the summer season.
+          From 11.06.2027 to 13.09.2027 the Subotica - Belgrade - Bar train will be added to the timetable
+        hr: |
+          Na ovoj ruti vlakovi voze samo u ljetnoj sezoni.
+          Od 11.06.2027 do 13.09.2027 u vozni red bit će dodan vlak Subotica - Beograd - Bar
+        ru: |
+          По этому маршруту поезда есть только в летний сезон.
+          С 11.06.2027 по 13.09.2027 в расписании добавится поезд Суботица - Белград - Бар
+        sk: |
+          Na tejto trase vlaky premávajú iba v letnej sezóne.
+          Od 11.06.2027 do 13.09.2027 bude do cestovného poriadku pridaný vlak Subotica - Belehrad - Bar
+        sr: |
+          Na ovoj ruti vozovi saobraćaju samo u letnjoj sezoni.
+          Od 11.06.2027 do 13.09.2027 u vozni red biće dodat voz Subotica - Beograd - Bar
+        tr: |
+          Bu güzergahta trenler yalnızca yaz sezonunda çalışır.
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Belgrad - Bar treni tarifeye eklenecek
+        uk: |
+          На цьому маршруті поїзди курсують лише в літній сезон.
+          З 11.06.2027 по 13.09.2027 до розкладу додасться поїзд Суботиця - Белград - Бар
+    - name: winter-early
+      start: 2026-12-13
+      end: 2027-06-10
+      fetch_date: 2026-12-14
+      update_button_alert_text:
+        be: |
+          Расклад ужо абноўлены
+          З 11.06.2027 па 13.09.2027 дадасца цягнік Суботыца - Бар
 
           У астатнім расклад не зменіцца
         de: |
           Der Fahrplan wurde bereits aktualisiert
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Bar hinzugefügt
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Bar hinzugefügt
 
           Der restliche Fahrplan bleibt unverändert
         en: |
           The timetable has already been updated
-          From 13.06.2026 to 14.09.2026 the Subotica - Bar train will be added
+          From 11.06.2027 to 13.09.2027 the Subotica - Bar train will be added
 
           The rest of the timetable will not change
         hr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se vlak Subotica - Bar
 
           Ostatak voznog reda neće se promijeniti
         ru: |
           Расписание уже обновлено
-          13.06.2026 по 14.09.2026 добавится поезд Суботица - Бар
+          С 11.06.2027 по 13.09.2027 добавится поезд Суботица - Бар
 
-          В остальном расписание не изменится
+          Остальное расписание не изменится
         sk: |
           Cestovný poriadok bol už aktualizovaný
-          Od 13.06.2026 do 14.09.2026 bude pridaný vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 bude pridaný vlak Subotica - Bar
 
           Zvyšok cestovného poriadku sa nezmení
         sr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se voz Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se voz Subotica - Bar
 
           Ostatak voznog reda se neće promeniti
         tr: |
           Tarife zaten güncellendi
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Bar treni eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Bar treni eklenecek
 
           Geri kalan tarife değişmeyecek
         uk: |
           Розклад вже оновлено
-          З 13.06.2026 по 14.09.2026 додасться поїзд Суботиця - Бар
+          З 11.06.2027 по 13.09.2027 додасться поїзд Суботиця - Бар
 
           В іншому розклад не зміниться
       no_trains_warning:
         be: |
           На гэтым маршруце цягнікі ходзяць толькі ў летні сезон.
-          З 13.06.2026 па 14.09.2026 у расклад дадасца цягнік Суботыца - Белград - Бар
+          З 11.06.2027 па 13.09.2027 у расклад дадасца цягнік Суботыца - Белград - Бар
         de: |
           Auf dieser Strecke fahren Züge nur in der Sommersaison.
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Belgrad - Bar in den Fahrplan aufgenommen
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Belgrad - Bar in den Fahrplan aufgenommen
         en: |
           Trains on this route run only in the summer season.
-          From 13.06.2026 to 14.09.2026 the Subotica - Belgrade - Bar train will be added to the timetable
+          From 11.06.2027 to 13.09.2027 the Subotica - Belgrade - Bar train will be added to the timetable
         hr: |
           Na ovoj ruti vlakovi voze samo u ljetnoj sezoni.
-          Od 13.06.2026 do 14.09.2026 u vozni red bit će dodan vlak Subotica - Beograd - Bar
+          Od 11.06.2027 do 13.09.2027 u vozni red bit će dodan vlak Subotica - Beograd - Bar
         ru: |
-          По этому маршруту поезда есть только в летний сезон. 
-          С 13.06.2026 по 14.09.2026 в расписании добавится поезд Суботица - Белград - Бар
+          По этому маршруту поезда есть только в летний сезон.
+          С 11.06.2027 по 13.09.2027 в расписании добавится поезд Суботица - Белград - Бар
         sk: |
           Na tejto trase vlaky premávajú iba v letnej sezóne.
-          Od 13.06.2026 do 14.09.2026 bude do cestovného poriadku pridaný vlak Subotica - Belehrad - Bar
+          Od 11.06.2027 do 13.09.2027 bude do cestovného poriadku pridaný vlak Subotica - Belehrad - Bar
         sr: |
           Na ovoj ruti vozovi saobraćaju samo u letnjoj sezoni.
-          Od 13.06.2026 do 14.09.2026 u vozni red biće dodat voz Subotica - Beograd - Bar
+          Od 11.06.2027 do 13.09.2027 u vozni red biće dodat voz Subotica - Beograd - Bar
         tr: |
           Bu güzergahta trenler yalnızca yaz sezonunda çalışır.
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Belgrad - Bar treni tarifeye eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Belgrad - Bar treni tarifeye eklenecek
         uk: |
           На цьому маршруті поїзди курсують лише в літній сезон.
-          З 13.06.2026 по 14.09.2026 до розкладу додасться поїзд Суботиця - Белград - Бар
+          З 11.06.2027 по 13.09.2027 до розкладу додасться поїзд Суботиця - Белград - Бар
     - name: pre-summer
-      start: 2026-06-12
-      end: 2026-06-12
-      fetch_date: 2026-06-12
+      start: 2027-06-11
+      end: 2027-06-11
+      fetch_date: 2027-06-11
       update_button_alert_text:
         be: |
           Расклад ужо абноўлены
-          З 13.06.2026 па 14.09.2026 дадасца цягнік Суботыца - Бар
+          З 11.06.2027 па 13.09.2027 дадасца цягнік Суботыца - Бар
 
           У астатнім расклад не зменіцца
         de: |
           Der Fahrplan wurde bereits aktualisiert
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Bar hinzugefügt
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Bar hinzugefügt
 
           Der restliche Fahrplan bleibt unverändert
         en: |
           The timetable has already been updated
-          From 13.06.2026 to 14.09.2026 the Subotica - Bar train will be added
+          From 11.06.2027 to 13.09.2027 the Subotica - Bar train will be added
 
           The rest of the timetable will not change
         hr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se vlak Subotica - Bar
 
           Ostatak voznog reda neće se promijeniti
         ru: |
           Расписание уже обновлено
-          13.06.2026 по 14.09.2026 добавится поезд Суботица - Бар
+          С 11.06.2027 по 13.09.2027 добавится поезд Суботица - Бар
 
-          В остальном расписание не изменится
+          Остальное расписание не изменится
         sk: |
           Cestovný poriadok bol už aktualizovaný
-          Od 13.06.2026 do 14.09.2026 bude pridaný vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 bude pridaný vlak Subotica - Bar
 
           Zvyšok cestovného poriadku sa nezmení
         sr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se voz Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se voz Subotica - Bar
 
           Ostatak voznog reda se neće promeniti
         tr: |
           Tarife zaten güncellendi
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Bar treni eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Bar treni eklenecek
 
           Geri kalan tarife değişmeyecek
         uk: |
           Розклад вже оновлено
-          З 13.06.2026 по 14.09.2026 додасться поїзд Суботиця - Бар
+          З 11.06.2027 по 13.09.2027 додасться поїзд Суботиця - Бар
 
           В іншому розклад не зміниться
       no_trains_warning:
         be: |
           На гэтым маршруце цягнікі ходзяць толькі ў летні сезон.
-          З 13.06.2026 па 14.09.2026 у расклад дадасца цягнік Суботыца - Белград - Бар
+          З 11.06.2027 па 13.09.2027 у расклад дадасца цягнік Суботыца - Белград - Бар
         de: |
           Auf dieser Strecke fahren Züge nur in der Sommersaison.
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Belgrad - Bar in den Fahrplan aufgenommen
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Belgrad - Bar in den Fahrplan aufgenommen
         en: |
           Trains on this route run only in the summer season.
-          From 13.06.2026 to 14.09.2026 the Subotica - Belgrade - Bar train will be added to the timetable
+          From 11.06.2027 to 13.09.2027 the Subotica - Belgrade - Bar train will be added to the timetable
         hr: |
           Na ovoj ruti vlakovi voze samo u ljetnoj sezoni.
-          Od 13.06.2026 do 14.09.2026 u vozni red bit će dodan vlak Subotica - Beograd - Bar
+          Od 11.06.2027 do 13.09.2027 u vozni red bit će dodan vlak Subotica - Beograd - Bar
         ru: |
-          По этому маршруту поезда есть только в летний сезон. 
-          С 13.06.2026 по 14.09.2026 в расписании добавится поезд Суботица - Белград - Бар
+          По этому маршруту поезда есть только в летний сезон.
+          С 11.06.2027 по 13.09.2027 в расписании добавится поезд Суботица - Белград - Бар
         sk: |
           Na tejto trase vlaky premávajú iba v letnej sezóne.
-          Od 13.06.2026 do 14.09.2026 bude do cestovného poriadku pridaný vlak Subotica - Belehrad - Bar
+          Od 11.06.2027 do 13.09.2027 bude do cestovného poriadku pridaný vlak Subotica - Belehrad - Bar
         sr: |
           Na ovoj ruti vozovi saobraćaju samo u letnjoj sezoni.
-          Od 13.06.2026 do 14.09.2026 u vozni red biće dodat voz Subotica - Beograd - Bar
+          Od 11.06.2027 do 13.09.2027 u vozni red biće dodat voz Subotica - Beograd - Bar
         tr: |
           Bu güzergahta trenler yalnızca yaz sezonunda çalışır.
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Belgrad - Bar treni tarifeye eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Belgrad - Bar treni tarifeye eklenecek
         uk: |
           На цьому маршруті поїзди курсують лише в літній сезон.
-          З 13.06.2026 по 14.09.2026 до розкладу додасться поїзд Суботиця - Белград - Бар
+          З 11.06.2027 по 13.09.2027 до розкладу додасться поїзд Суботиця - Белград - Бар
     - name: summer
-      start: 2026-06-13
-      end: 2026-09-13
-      fetch_date: 2026-06-13
+      start: 2027-06-12
+      end: 2027-09-12
+      fetch_date: 2027-06-12
       update_button_alert_text:
         be: |
           Расклад ужо абноўлены
-          З 13.06.2026 па 14.09.2026 дадасца цягнік Суботыца - Бар
+          З 11.06.2027 па 13.09.2027 дадасца цягнік Суботыца - Бар
 
           У астатнім расклад не зменіцца
         de: |
           Der Fahrplan wurde bereits aktualisiert
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Bar hinzugefügt
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Bar hinzugefügt
 
           Der restliche Fahrplan bleibt unverändert
         en: |
           The timetable has already been updated
-          From 13.06.2026 to 14.09.2026 the Subotica - Bar train will be added
+          From 11.06.2027 to 13.09.2027 the Subotica - Bar train will be added
 
           The rest of the timetable will not change
         hr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se vlak Subotica - Bar
 
           Ostatak voznog reda neće se promijeniti
         ru: |
           Расписание уже обновлено
-          13.06.2026 по 14.09.2026 добавится поезд Суботица - Бар
+          С 11.06.2027 по 13.09.2027 добавится поезд Суботица - Бар
 
-          В остальном расписание не изменится
+          Остальное расписание не изменится
         sk: |
           Cestovný poriadok bol už aktualizovaný
-          Od 13.06.2026 do 14.09.2026 bude pridaný vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 bude pridaný vlak Subotica - Bar
 
           Zvyšok cestovného poriadku sa nezmení
         sr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se voz Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se voz Subotica - Bar
 
           Ostatak voznog reda se neće promeniti
         tr: |
           Tarife zaten güncellendi
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Bar treni eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Bar treni eklenecek
 
           Geri kalan tarife değişmeyecek
         uk: |
           Розклад вже оновлено
-          З 13.06.2026 по 14.09.2026 додасться поїзд Суботиця - Бар
+          З 11.06.2027 по 13.09.2027 додасться поїзд Суботиця - Бар
 
           В іншому розклад не зміниться
       no_trains_warning: # should not happen
@@ -226,152 +304,152 @@ timetable:
         tr:
         uk:
     - name: post-summer
-      start: 2026-09-14
-      end: 2026-09-14
-      fetch_date: 2026-09-14
+      start: 2027-09-13
+      end: 2027-09-13
+      fetch_date: 2027-09-13
       update_button_alert_text:
         be: |
           Расклад ужо абноўлены
-          З 13.06.2026 па 14.09.2026 дадасца цягнік Суботыца - Бар
+          З 11.06.2027 па 13.09.2027 дадасца цягнік Суботыца - Бар
 
           У астатнім расклад не зменіцца
         de: |
           Der Fahrplan wurde bereits aktualisiert
-          Vom 13.06.2026 bis 14.09.2026 wird der Zug Subotica - Bar hinzugefügt
+          Vom 11.06.2027 bis 13.09.2027 wird der Zug Subotica - Bar hinzugefügt
 
           Der restliche Fahrplan bleibt unverändert
         en: |
           The timetable has already been updated
-          From 13.06.2026 to 14.09.2026 the Subotica - Bar train will be added
+          From 11.06.2027 to 13.09.2027 the Subotica - Bar train will be added
 
           The rest of the timetable will not change
         hr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se vlak Subotica - Bar
 
           Ostatak voznog reda neće se promijeniti
         ru: |
           Расписание уже обновлено
-          13.06.2026 по 14.09.2026 добавится поезд Суботица - Бар
+          С 11.06.2027 по 13.09.2027 добавится поезд Суботица - Бар
 
-          В остальном расписание не изменится
+          Остальное расписание не изменится
         sk: |
           Cestovný poriadok bol už aktualizovaný
-          Od 13.06.2026 do 14.09.2026 bude pridaný vlak Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 bude pridaný vlak Subotica - Bar
 
           Zvyšok cestovného poriadku sa nezmení
         sr: |
           Vozni red je već ažuriran
-          Od 13.06.2026 do 14.09.2026 dodaje se voz Subotica - Bar
+          Od 11.06.2027 do 13.09.2027 dodaje se voz Subotica - Bar
 
           Ostatak voznog reda se neće promeniti
         tr: |
           Tarife zaten güncellendi
-          13.06.2026 ile 14.09.2026 tarihleri arasında Subotica - Bar treni eklenecek
+          11.06.2027 ile 13.09.2027 tarihleri arasında Subotica - Bar treni eklenecek
 
           Geri kalan tarife değişmeyecek
         uk: |
           Розклад вже оновлено
-          З 13.06.2026 по 14.09.2026 додасться поїзд Суботиця - Бар
+          З 11.06.2027 по 13.09.2027 додасться поїзд Суботиця - Бар
 
           В іншому розклад не зміниться
       no_trains_warning:
         be: |
           На гэтым маршруце зараз няма цягнікоў, яны з'явяцца ў раскладзе толькі ў наступны летні сезон.
-          Расклад на 2027 год будзе апублікаваны ў снежні.
+          Расклад на 2028 год будзе апублікаваны ў снежні.
         de: |
           Auf dieser Strecke gibt es derzeit keine Züge; sie werden erst in der nächsten Sommersaison in den Fahrplan aufgenommen.
-          Der Fahrplan für 2027 wird im Dezember veröffentlicht.
+          Der Fahrplan für 2028 wird im Dezember veröffentlicht.
         en: |
           There are currently no trains on this route; they will appear in the timetable only in the next summer season.
-          The 2027 timetable will be published in December.
+          The 2028 timetable will be published in December.
         hr: |
           Na ovoj ruti trenutno nema vlakova; pojavit će se u voznom redu tek u sljedećoj ljetnoj sezoni.
-          Vozni red za 2027. bit će objavljen u prosincu.
+          Vozni red za 2028. bit će objavljen u prosincu.
         ru: |
-          По этому маршруту сейчас нет поездов, они появятся в расписании только в следующий летний сезон. 
-          Расписание на 2027 год будет опубликовано в декабре.
+          По этому маршруту сейчас нет поездов, они появятся в расписании только в следующий летний сезон.
+          Расписание на 2028 год будет опубликовано в декабре.
         sk: |
           Na tejto trase momentálne nie sú žiadne vlaky; objavia sa v cestovnom poriadku až v nasledujúcej letnej sezóne.
-          Cestovný poriadok na rok 2027 bude zverejnený v decembri.
+          Cestovný poriadok na rok 2028 bude zverejnený v decembri.
         sr: |
           Na ovoj ruti trenutno nema vozova; pojaviće se u voznom redu tek u sledećoj letnjoj sezoni.
-          Vozni red za 2027. godinu biće objavljen u decembru.
+          Vozni red za 2028. godinu biće objavljen u decembru.
         tr: |
           Bu güzergahta şu anda tren bulunmamaktadır; bir sonraki yaz sezonunda tarifeye eklenecektir.
-          2027 tarifesi Aralık ayında yayınlanacak.
+          2028 tarifesi Aralık ayında yayınlanacak.
         uk: |
           На цьому маршруті зараз немає поїздів, вони з'являться в розкладі лише в наступний літній сезон.
-          Розклад на 2027 рік буде опублікований у грудні.
+          Розклад на 2028 рік буде опублікований у грудні.
     - name: winter-late
-      start: 2026-09-15
-      end: # 2026-12-12 - no timetable available after this date
-      fetch_date: 2026-09-15
+      start: 2027-09-14
+      end: # 2027-12-11 - no timetable available after this date
+      fetch_date: 2027-09-14
       update_button_alert_text:
         be: |
           Расклад ужо абноўлены
 
-          Да 13 снежня 2026 года ён застанецца ранейшым.
+          Да 12 снежня 2027 года ён застанецца ранейшым.
         de: |
           Der Fahrplan wurde bereits aktualisiert
 
-          Er bleibt bis zum 13. Dezember 2026 unverändert.
+          Er bleibt bis zum 12. Dezember 2027 unverändert.
         en: |
           The timetable has already been updated
 
-          It will remain unchanged until December 13, 2026.
+          It will remain unchanged until December 12, 2027.
         hr: |
           Vozni red je već ažuriran
 
-          Ostat će isti do 13. prosinca 2026.
+          Ostat će isti do 12. prosinca 2027.
         ru: |
           Расписание уже обновлено
-          
-          До 13 декабря 2026 оно останется прежним.
+
+          До 12 декабря 2027 оно останется прежним.
         sk: |
           Cestovný poriadok bol už aktualizovaný
 
-          Do 13. decembra 2026 zostane nezmenený.
+          Do 12. decembra 2027 zostane nezmenený.
         sr: |
           Vozni red je već ažuriran
 
-          Ostaće isti do 13. decembra 2026.
+          Ostaće isti do 12. decembra 2027.
         tr: |
           Tarife zaten güncellendi
 
-          13 Aralık 2026'ya kadar aynı kalacak.
+          12 Aralık 2027'ya kadar aynı kalacak.
         uk: |
           Розклад вже оновлено
 
-          До 13 грудня 2026 він залишиться незмінним.
+          До 12 грудня 2027 він залишиться незмінним.
       no_trains_warning:
         be: |
           На гэтым маршруце зараз няма цягнікоў, яны з'явяцца ў раскладзе толькі ў наступны летні сезон.
-          Расклад на 2027 год будзе апублікаваны ў снежні.
+          Расклад на 2028 год будзе апублікаваны ў снежні.
         de: |
           Auf dieser Strecke gibt es derzeit keine Züge; sie werden erst in der nächsten Sommersaison in den Fahrplan aufgenommen.
-          Der Fahrplan für 2027 wird im Dezember veröffentlicht.
+          Der Fahrplan für 2028 wird im Dezember veröffentlicht.
         en: |
           There are currently no trains on this route; they will appear in the timetable only in the next summer season.
-          The 2027 timetable will be published in December.
+          The 2028 timetable will be published in December.
         hr: |
           Na ovoj ruti trenutno nema vlakova; pojavit će se u voznom redu tek u sljedećoj ljetnoj sezoni.
-          Vozni red za 2027. bit će objavljen u prosincu.
+          Vozni red za 2028. bit će objavljen u prosincu.
         ru: |
-          По этому маршруту сейчас нет поездов, они появятся в расписании только в следующий летний сезон. 
-          Расписание на 2027 год будет опубликовано в декабре.
+          По этому маршруту сейчас нет поездов, они появятся в расписании только в следующий летний сезон.
+          Расписание на 2028 год будет опубликовано в декабре.
         sk: |
           Na tejto trase momentálne nie sú žiadne vlaky; objavia sa v cestovnom poriadku až v nasledujúcej letnej sezóne.
-          Cestovný poriadok na rok 2027 bude zverejnený v decembri.
+          Cestovný poriadok na rok 2028 bude zverejnený v decembri.
         sr: |
           Na ovoj ruti trenutno nema vozova; pojaviće se u voznom redu tek u sledećoj letnjoj sezoni.
-          Vozni red za 2027. godinu biće objavljen u decembru.
+          Vozni red za 2028. godinu biće objavljen u decembru.
         tr: |
           Bu güzergahta şu anda tren bulunmamaktadır; bir sonraki yaz sezonunda tarifeye eklenecektir.
-          2027 tarifesi Aralık ayında yayınlanacak.
+          2028 tarifesi Aralık ayında yayınlanacak.
         uk: |
           На цьому маршруті зараз немає поїздів, вони з'являться в розкладі лише в наступний літній сезон.
-          Розклад на 2027 рік буде опублікований у грудні.
+          Розклад на 2028 рік буде опублікований у грудні.
   routes:
     - start: Bar
       finish: Subotica
