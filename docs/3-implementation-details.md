@@ -167,7 +167,7 @@ to be compiled.
 Exporter: `cmd/exporter`
 
 The Exporter prepares the necessary data structures for finding routes. It parses
-the [official site](https://zpcg.me/search)
+the official site's API (`https://api.zpcg.me/api`, the same data as the [official timetable](https://www.zpcg.me/en/timetable))
 and saves these structures as a Go code file in `gen/timetable/timetable.gen.go`. The entire timetable is then compiled
 directly into the executable file, making it accessible without any additional steps.
 
