@@ -20,14 +20,14 @@ const (
 	defaultTimetable = timetablePathEn
 )
 
-// languageTagToTimetablePath picks the closest site language: Latin Montenegrin for Serbian and Croatian,
-// Cyrillic Montenegrin for East Slavic languages, English for the rest
+// languageTagToTimetablePath picks the site language: Cyrillic for Serbian, Latin Montenegrin for Croatian,
+// English for everyone else
 var languageTagToTimetablePath = map[language.Tag]string{
-	language.Russian:        timetablePathCyr,
-	language.Ukrainian:      timetablePathCyr,
-	model_render.Belarusian: timetablePathCyr,
-	language.Serbian:        timetablePathLat,
+	language.Serbian:        timetablePathCyr,
 	language.Croatian:       timetablePathLat,
+	language.Russian:        timetablePathEn,
+	language.Ukrainian:      timetablePathEn,
+	model_render.Belarusian: timetablePathEn,
 	language.English:        timetablePathEn,
 	language.German:         timetablePathEn,
 	language.Slovak:         timetablePathEn,

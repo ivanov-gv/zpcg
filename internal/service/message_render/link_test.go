@@ -18,12 +18,17 @@ func TestGetUrlToTimetable(t *testing.T) {
 	})
 
 	t.Run("site language by user language", func(t *testing.T) {
-		assert.Equal(t, "https://www.zpcg.me/en/timetable?do=Podgorica&od=Bar",
-			getUrlToTimetable(language.English, "Bar", "Podgorica"))
 		assert.Equal(t, "https://www.zpcg.me/cir/red-voznje?do=Podgorica&od=Bar",
-			getUrlToTimetable(language.Russian, "Bar", "Podgorica"))
-		assert.Equal(t, "https://www.zpcg.me/me/red-voznje?do=Podgorica&od=Bar",
 			getUrlToTimetable(language.Serbian, "Bar", "Podgorica"))
+		assert.Equal(t, "https://www.zpcg.me/me/red-voznje?do=Podgorica&od=Bar",
+			getUrlToTimetable(language.Croatian, "Bar", "Podgorica"))
+		for _, languageTag := range model_render.SupportedLanguages {
+			if languageTag == language.Serbian || languageTag == language.Croatian {
+				continue
+			}
+			assert.Equal(t, "https://www.zpcg.me/en/timetable?do=Podgorica&od=Bar",
+				getUrlToTimetable(languageTag, "Bar", "Podgorica"), "lang tag: %s", languageTag)
+		}
 	})
 
 	t.Run("unknown language falls back to English", func(t *testing.T) {
